@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [LLM-Routing-Guards-And-Calibration-Pipeline](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline), where it is developed further. Its code, results and history are in [`sources/GPU-Memory-Fragmentation-Diagnosis`](https://github.com/rishika1099/LLM-Routing-Guards-And-Calibration-Pipeline/tree/main/sources/GPU-Memory-Fragmentation-Diagnosis).
+
 # Memory Fragmentation Detective
 
 **What does allocation-size diversity actually cost a GPU caching allocator?**
